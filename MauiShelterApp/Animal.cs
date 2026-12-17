@@ -1,0 +1,2 @@
+namespace MauiShelterApp;
+public class Animal { public int Id{get;set;} public string Name{get;set;}=""; public string Age{get;set;}=""; public string Character{get;set;}=""; public string Description{get;set;}=""; public bool Vaccinated{get;set;} public bool Adopted{get;set;} public string VaccinationText=>Vaccinated?"Прививка отмечена":"Нет отметки о прививке"; public string StatusText=>Adopted?"Уже дома":"Ищет дом"; }
